@@ -1,0 +1,152 @@
+[
+  {
+    "query_id": 1,
+    "query": "My Samsung refrigerator stopped cooling overnight in Toronto. I need an emergency repair service that can come today.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 2,
+    "query": "The heating element in my Whirlpool dryer burned out in Vancouver. Can you recommend a repair service that stocks parts locally?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 3,
+    "query": "My dishwasher is leaking water all over the kitchen floor in Calgary. I need a reliable repair company with weekend availability.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 4,
+    "query": "The ice maker in my LG fridge isn't working in Montreal. Which repair services specialize in LG appliances and offer warranties?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 5,
+    "query": "My Maytag washing machine won't spin in Ottawa. I need a repair service that offers same-day appointments and fair pricing.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 6,
+    "query": "The oven in my KitchenAid range won't heat up properly in Edmonton. Can you find repair services that work on high-end appliances?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 7,
+    "query": "My microwave stopped working completely in Winnipeg. I need a repair service that can diagnose if it's worth fixing or should be replaced.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 8,
+    "query": "The compressor on my freezer is making loud noises in Halifax. Which repair companies have experience with commercial-grade appliances?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 9,
+    "query": "My garbage disposal is jammed and won't turn on in Hamilton. I need a repair service that handles both plumbing and appliance issues.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 10,
+    "query": "The control panel on my front-load washer is flickering in London, Ontario. Can you recommend services that work on electronic components?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 11,
+    "query": "My gas stove has a burner that won't light in Quebec City. I need a certified repair service that's licensed to work on gas appliances.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 12,
+    "query": "The water filter in my refrigerator needs replacement in Victoria, BC. Which services offer maintenance packages for multiple appliances?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 13,
+    "query": "My central air conditioning unit isn't cooling properly in Saskatoon. I need HVAC repair services with emergency availability.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 14,
+    "query": "The timer on my electric dryer is stuck in Regina. Can you find repair services that offer free estimates and upfront pricing?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 15,
+    "query": "My induction cooktop has a cracked surface in Kitchener-Waterloo. I need specialists who work on modern cooking appliances.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 16,
+    "query": "The defrost cycle on my upright freezer isn't working in Thunder Bay. Which services have experience with older appliance models?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 17,
+    "query": "My stackable washer-dryer combo is vibrating excessively in Sherbrooke. I need repair services that work in small spaces.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 18,
+    "query": "The wine cooler in my kitchen stopped maintaining temperature in Mississauga. Can you recommend luxury appliance repair specialists?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 19,
+    "query": "My heat pump isn't switching between heating and cooling in St. John's, Newfoundland. I need certified HVAC technicians.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 20,
+    "query": "The water line to my refrigerator ice maker is frozen in Fredericton. Which services handle both appliance and plumbing repairs?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 21,
+    "query": "My commercial-grade mixer for my bakery broke down in Charlottetown. I need repair services that work on restaurant equipment.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 22,
+    "query": "The heating coil in my hot water tank failed in Yellowknife. I need services experienced with extreme weather conditions and insulation.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 23,
+    "query": "My smart home appliances aren't connecting to WiFi properly in Red Deer. Can you find tech-savvy repair services?",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 24,
+    "query": "The door seal on my front-load washer is moldy and torn in Barrie. I need services that offer preventive maintenance advice.",
+    "ground_truth": "",
+    "rag_system": ""
+  },
+  {
+    "query_id": 25,
+    "query": "Multiple appliances in my rental property need servicing in Trois-Rivières. Which companies offer landlord discounts and bulk service rates?",
+    "ground_truth": "",
+    "rag_system": ""
+  }
+]
